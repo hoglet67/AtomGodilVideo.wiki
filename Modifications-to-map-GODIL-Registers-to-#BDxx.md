@@ -12,16 +12,14 @@ In addition, one flying lead is needed to connect nBXXX from IC23 pin 12 to the 
 
 This worked in my Atom, but not in Roland's. The problem is that data bus line D6 ends up being loaded with three GODIL pullups in parallel, which is too much load for some 6502's to drive.
 
-ICs 27-29 should be removed, and replaced with wire links.
-
-Be careful with IC29, as this is underneath the GODIL and there is very little clearance. Check carefully for short.
+ICs 27-29 are removed, and replaced with wire links. Be careful with IC29, as this is underneath the GODIL and there is very little clearance. Check carefully for shorts.
 
 For more details, see:
 * http://stardot.org.uk/forums/viewtopic.php?f=44&t=7320&start=30#p75622
 
 ### Option 2 - Replace IC23 with a GAL
 
-It's possible to replace IC23 with a suitably programmed GAL16V8.
+It's possible to replace IC23 with a suitably programmed GAL16V8 that will enable the Video Bus Buffers also when address #BDxx is accessed.
 
 This is the configuration both myself and Roland are using.
 
@@ -30,8 +28,12 @@ The following extra signals need routing to the GAL:
 * A9 (e.g. IC20 pin 22)
 * nBCXX (e.g. IC49 pin 7)
 
-The GAL design is here@
+The GAL design files are here:
 * https://github.com/hoglet67/AtomGodilVideo/tree/master/gal
+
+I used a Lattice GAL16V8D 15QPN which a programmed with a cheap Genius G540.
+
+The GAL is 20 pin DIP, and IC23 is a 16 pin DIP, so the GAL will overhang the socket. Pin 1 of the GAL goes in Pin 1 of the socket, and then pins 10 and 12 on the GAL must be linked to connect the GND pin.
 
 For more details, see:
 * http://stardot.org.uk/forums/viewtopic.php?f=44&t=7320&start=120#p76977
