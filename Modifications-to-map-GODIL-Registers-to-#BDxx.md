@@ -30,6 +30,9 @@ The following extra signals need routing to the GAL:
 * A9 (e.g. IC20 pin 22)
 * nBCXX (e.g. IC49 pin 7)
 
+The GAL design is here@
+* https://github.com/hoglet67/AtomGodilVideo/tree/master/gal
+
 For more details, see:
 * http://stardot.org.uk/forums/viewtopic.php?f=44&t=7320&start=120#p76977
 * http://stardot.org.uk/forums/viewtopic.php?f=44&t=7320&start=210#p77832
