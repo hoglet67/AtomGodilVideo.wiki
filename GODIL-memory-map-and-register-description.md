@@ -2,6 +2,22 @@ All of the following registers are write-only
 
 Two addresses are given for each register: the first is with the SID Address jumper on the GODIL fitted, the second is with the SID Address jumper of the GODIL removed.
 
+| Description | SID Address Jumper On | SID Address Jumper Off |
+|-------------|-----------------------|------------------------|
+| SID Registers | #BDC0-#BDDC | #9FE0-#9FFC |
+| Mode Extension Register | #BDE0 | #9FC0 | 
+| Character Address Register | #BDE1 | #9FC1 | 
+| VGA80x40 Hardware Cursor Column Register | #BDE2 | #9FC2 | 
+| VGA80x40 Hardware Cursor Row Register | #BDE3 | #9FC3 | 
+| VGA80x40 Control Register 1 | #BDE5 | #9FC4 | 
+| VGA80x40 Control Register 2 | #BDE5 | #9FC4 | 
+| Character Data Registers  | #BDF0-#BDFB | #9FD0-#9FDB | 
+| VGA80x40 Character Values | #8000-#8C7F | #8000-#8C7F | 
+| VGA80x40 Character Attributes | #8C80-#98FF | #8C80-#98FF |
+
+
+
+
 ## SID Registers
 
 Address: #BDC0-#BDDC or #9FE0-#9FFC
