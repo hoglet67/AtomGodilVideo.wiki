@@ -1,65 +1,77 @@
-## Jumpers and Connections
+## Introduction
+
+This page covers the how to install the GODIL into your Atom.
+
+For most users, the starting point should be the basic installation, which require no modifications to the Atom, and just one flying lead.
+
+Beyond this, modifications are described that:
+* make the VGA signals available on PL4.
+* relocate the GODIL register block to #BDXX, for compatibility with existing Atom SID software.
+
+## Jumpers and Connections Reference
 
 This diagram shows the jumpers and connections to the GODIL.
 ![godil_jumper_and_connections.png](https://raw2.github.com/hoglet67/AtomGodilVideo/master/docs/godil_jumper_and_connections.png)
 
-The two power supply jumpers must always be fitted.
+The two power supply jumpers must always be fitted as shown.
 
 **Please check and then double check they have been put in the right place**
-## Minimal Configuration
 
-The minimal configuration results in:
-* the GODIL register mapped to #9FC0-#9FFF
-* VGA available on the GODIL test connector at the bottom
+## Basic Installation
+
+The basic installation of the GODIL into the Atom results in:
+* the GODIL registers mapped to #9FC0-#9FFF.
+* VGA available on the GODIL test connector at the bottom of the GODIL.
 
 Start by carefully removing the following ICs:
-* IC31 - the 6847
-* IC30 - a 74LS138 address decoder
-* IC32-IC43 - the 2114L Video RAMs
+* IC31 - the 6847.
+* IC30 - a 74LS138 address decoder.
+* IC32-IC43 - the 2114L Video RAMs.
 
 The GODIL then replaces IC31 (the 6847).
 
-**It should be oriented so the 2x7 pin programming connector is towards the rear of the Atom.**
+**Important: Orient the GODIL so the 2x7 pin programming connector is towards the rear of the Atom.**
 
 Connect a flying lead from nWRS (e.g. pin 10 of one of the empty Video RAM sockets - IC32-IC43) to pin D1 on the GODIL.
 
 ## Preserving Atom Reset Behaviour
 
-To keep the Atom in Text Mode when Reset held down, connect a second flying lead to from nRESET (e.g. pin 40 of the 6502 - IC22) to pin C1 of the GODIL.
+This step is optional. To keep the Atom in Text Mode when Reset held down, connect a second flying lead to from nRESET (e.g. pin 40 of the 6502 - IC22) to pin C1 of the GODIL.
 
-## Making up Video/Audio Cables - Option 1
+## Making up Video/Audio Cables
 
-You need to make up a video cable that will connect the 1x9 way test connector at the bottom of the GODIL to the VGA input on a LCD monitor. This can be quite fiddly, and requires a reasonable level of soldering ability. You'll need:
+You need to make up a video cable that will connect the 1x9 way test connector at the bottom of the GODIL to the VGA input on a LCD monitor. This can be quite fiddly, and requires a reasonable level of soldering ability.
+
+You'll need:
 * An old VGA cable
-* A 1x8 piece of 0.1" header
-* Eight 0.1" jumpers
+* A 1x8 piece of 0.1" header strip
+* Eight 0.1" jumpers (to connect the header strip to the GODIL test connector)
 * Resistors: 180R, 680R and 3K3
 * Capacitor: 4.7nF
-* Some small heatshrink tubing
-* A multimeter
+* Some small heat-shrink tubing
 
-Cut one one off the VGA cable, strip back the insulation, and make up a cable according to the following diagram:
+Cut one connector off the VGA cable, strip back the insulation, and make up a cable according to the following diagram:
 
 ![godil_test_connector.png](https://raw2.github.com/hoglet67/AtomGodilVideo/master/docs/godil_test_connector.png)
 
-You'll need to use the multimeter to determine which wire connects to which pin on the remaining VGA connector. The Red, Green, Blue and HSync signals are usually individually screen. Carefully strip these back, and connect each of the screens back to pin 1.
+You'll need to use a multimeter to determine which wire connects to which pin on the remaining VGA connector. The Red, Green, Blue and HSync signals are usually individually screen. Carefully strip these back, and connect each of the screens back to pin 1.
 
-## Making up Video/Audio Cables - Option 2
+## Modification 1 - VGA to Connector PL4
 
-An alternative is to route the VGA signals to PL4, which can be easier and neater to cable, but requires some modifications to the Atom and to the GODIL.
+In the basic installation described above, the VGA signals are picked up from the GODIL test connector.
 
-The only downside is that because of the limited number of signals between the 6847 and PL4, there is only 1 bit of Green, and so orange will appear as yellow.
+It is possible to route the VGA signals to Connector PL4, which can be easier and neater to cable, but requires some modifications to the Atom and to the GODIL. The only downside is that because of the limited number of signals between the 6847 and PL4, there is only 1 bit of Green, and so orange will appear as yellow.
+
+The following modifications are needed to the GODIL:
+* The level shifters driving the Red, Green and Blue signals on PL4 need to be bypassed with 0R 0603 surface mount resistors at R80, R82 and R84.
 
 The following modifications are needed to the Atom:
 * De-solder resistor R6 and capacitor C22.
 * Solder a wire between pin 28 of IC31 (the 6847 socket) to PL4 pin 9 (or make this connection between the pads of R6 and C22).
 
-The following modifications are needed to the GODIL:
-* The level shifters driving the Red, Green and Blue signals on PL4 need to be bypassed with 0R 0603 surface mount resistors.
-* 
-Don't attempt this unless you have access to a microscope and surface mount soldering station.
+**Don't attempt this unless you have access to a microscope and surface mount soldering station.**
 
-The connections to PL4 are as follows:
+The from PL4 to the VGA Monitor are as follows:
 * Pin 3 - Red via 330R resistor
 * Pin 6 - Green via 330R resistor
 * Pin 7 - Blue via 330R resistor
@@ -75,9 +87,9 @@ A small dongle can be made up from:
 
 To enable this mode, the jumper between GODIL pins C25 and A25 should be fitted.
 
-## Moving the GODIL Registers to #BDxx
+## Modification 2 - Moving the GODIL Registers to #BDxx
 
-In the minimal configuration described above, the GODIL registers end up at #9Fxx.
+In the basic installation described above, the GODIL registers end up at #9Fxx.
 
 There exists some Acorn Atom software (mostly written by Kees van Oss) that makes use of a SID chip, and that expects this to be at address #BDC0-#BDDF.
 
