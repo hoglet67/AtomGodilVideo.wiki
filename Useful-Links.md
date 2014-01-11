@@ -1,11 +1,11 @@
 This page contains links relevant to the GODIL Atom GODIL project.
 
 Stardot Threads:
-* [Atom GODIL VGA Adapter](http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=7320)
-* [Atom Colour Boards](http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=5994)
-* [Atom FPGA](http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=6313)
-* [Atom Software Archive](http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=6544)
-* [Atom SID](http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=7256)
+* [Atom GODIL VGA Adapter](http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=7320) - this project
+* [Atom Colour Boards](http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=5994) - my other colour board experimenrs
+* [Atom FPGA](http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=6313) - AlanD's Atom FPGA - where the 6847 core came from
+* [Atom Software Archive](http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=6544) - includes lots of SID software in the latest beta
+* [Atom SID](http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=7256) - Kees's original Atom SID
 
 Software Links:
 * [Xilinx ISE 10.1 Software](http://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools/v10_1.html)
