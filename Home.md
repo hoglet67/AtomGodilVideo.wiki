@@ -12,7 +12,7 @@ The AtomGodilVideo project is an FPGA based video adapter for the Acorn Atom. It
 - a full implementation of a SID sound chip, including filters.
 
 For further information, see the following pages:
-- [Godil jumpers and pinout].
+- [xxx](Godil jumpers and pinout).
 - GODIL memory map and register description.
 - Atom/GODIL modifications to output VGA to PL4.
 - Atom modifications to map GODIL to #BDxx.
