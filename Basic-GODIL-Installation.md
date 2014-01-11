@@ -5,14 +5,16 @@ This page covers the how to install the GODIL into your Atom.
 The starting point for most users should be the basic installation, which require no modifications to the Atom and just one flying lead between the GODIL and the Atom.
 
 Beyond this, modifications are described that:
-* Make the VGA signals available on PL4, for neater cabling.
+
+Make the VGA signals available on PL4, for neater cabling.
 * See [[Modifications to output VGA to Connector PL4]].
-* Relocate the GODIL register block to #BDXX, for compatibility with existing Atom SID software.
+
+Relocate the GODIL register block to #BDXX, for compatibility with existing Atom SID software.
 * See [[Modifications to map GODIL Registers to #BDxx]].
 
 ## Jumpers and Connections Reference
 
-This diagram shows the jumpers and connections to the GODIL.
+eoisThis diagram shows the jumpers and connections to the GODIL.
 ![godil_jumper_and_connections.png](https://raw2.github.com/hoglet67/AtomGodilVideo/master/docs/godil_jumper_and_connections.png)
 
 The two power supply jumpers must always be fitted as shown.
