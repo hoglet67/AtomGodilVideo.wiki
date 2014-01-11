@@ -10,7 +10,7 @@ Two addresses are given for each register: the first is with the SID Address jum
 | VGA80x40 Hardware Cursor Column Register | #BDE2 | #9FC2 | 
 | VGA80x40 Hardware Cursor Row Register | #BDE3 | #9FC3 | 
 | VGA80x40 Control Register 1 | #BDE4 | #9FC4 | 
-| VGA80x40 Control Register 2 | #BDE5 | #9FC4 | 
+| VGA80x40 Control Register 2 | #BDE5 | #9FC5 | 
 | Character Data Registers  | #BDF0-#BDFB | #9FD0-#9FDB | 
 | VGA80x40 Character Values | #8000-#8C7F | #8000-#8C7F | 
 | VGA80x40 Character Attributes | #8C80-#98FF | #8C80-#98FF |
