@@ -1,4 +1,4 @@
-All of the following registers are write-only
+The GODIL contains several registers controlling it's operation, plus the SID registers.
 
 Two addresses are given for each register: the first is with the SID Address jumper on the GODIL fitted, the second is with the SID Address jumper of the GODIL removed.
 
@@ -15,8 +15,7 @@ Two addresses are given for each register: the first is with the SID Address jum
 | VGA80x40 Character Values | #8000-#8C7F | #8000-#8C7F | 
 | VGA80x40 Character Attributes | #8C80-#98FF | #8C80-#98FF |
 
-
-
+All of the registers are write-only, unless otherwise stated.
 
 ## SID Registers
 
