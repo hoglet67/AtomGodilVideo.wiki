@@ -1,5 +1,7 @@
 All of the following registers are write-only
 
+Two addresses are given for each register: the first is with the SID Address jumper on the GODIL fitted, the second is with the SID Address jumper of the GODIL removed.
+
 ## SID Registers
 
 Address: #BDC0-#BDDC or #9FE0-#9FFC
@@ -10,7 +12,7 @@ See the SID Datasheet for the function of these registers.
 
 Address: #BDE0 or #9FC0
 
-Default value: #82
+Default value: #00
 
 | Bit | Description |  0   |  1   |
 |----------|----------------|-----|-----|
@@ -37,6 +39,8 @@ Default value: #82
 Address: #BDE1 or #9FC1
 
 Default value: #00
+
+This register is used to map a specific character of the character generator into the character data registers, so that the character definition can be updated.
 
 | Bit | Description |  0   |  1   |
 |----------|----------------|-----|-----|
@@ -69,6 +73,8 @@ Address: #BDE4 or #9FC4
 
 Default value: #82
 
+This register controls the operation of the VGA80x40 mode.
+
 | Bit | Description |  0   |  1   |
 |----------|----------------|-----|-----|
 | Bit 7 | Enable VGA Output  | Disabled | Enabled |
@@ -85,6 +91,8 @@ Default value: #82
 Address: #BDE5 or #9FC5
 
 Default value: #00
+
+This register controls the operation of the VGA80x40 mode.
 
 | Bit | Description |  0   |  1   |
 |----------|----------------|-----|-----|
@@ -105,21 +113,33 @@ These 12 registers allow the character selected by the Character Address registe
 
 Each character is 8 horizontal pixels by 12 vertical pixels. There is one register for each row of the character. Bit 7 corresponds to the left most pixel, and Bit 0 the right most pixel.
 
-## VGA80x40 Characters
+## VGA80x40 Character Values
 
 Address: #8000-#8C7F
 
-(3200 locations = 80x40)
+These memory locations control the character displayed on the screen in VGA80x40 mode. This address block comprises 3,200 location, one byte for each of the 80x40 character.
 
-## VGA80x40 Attributes
+The character value is used as an index into the same character generator as the 6847 uses.
 
-Address: #8C80-#98FF
-
-(3200 locations = 80x40)
+These memory locations are read/write.
 
 | Bit | Description |  0   |  1   |
 |----------|----------------|-----|-----|
-| Bit 7 | Semigraphics | Disabled |  Enabled|
+| Bit 7 | Inverse | Disabled |  Enabled |
+| Bit 6-0 | Character |  |  |
+
+
+## VGA80x40 Character Attributes
+
+Address: #8C80-#98FF
+
+These memory locations control the attributes character displayed on the screen in VGA80x40 mode. This address block comprises 3,200 location, one byte for each of the 80x40 character.
+
+These memory locations are read/write.
+
+| Bit | Description |  0   |  1   |
+|----------|----------------|-----|-----|
+| Bit 7 | Semigraphics | Disabled |  Enabled |
 | Bit 6 | Foreground Colour | No Red | Red |
 | Bit 5 | Foreground Colour | No Green | Green | 
 | Bit 4 | Foreground Colour  | No Blue | Blue |
