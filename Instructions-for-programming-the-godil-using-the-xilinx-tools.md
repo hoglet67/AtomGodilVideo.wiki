@@ -1,6 +1,6 @@
 Create a new directory called AtomGodil and copy the Top.bit file to this directory
 
-# Create the PROM File
+##  Create the PROM File
 
 Start iMPACT 10.0
 
@@ -27,7 +27,7 @@ From the top menu, select Operations/Generate File...
 
 Exit iMPACT, and don't bother saving the project
 
-# Program the PROM File into the GODIL
+## Program the PROM File into the GODIL
 
 Start iMPACT 10.0
 
