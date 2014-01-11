@@ -6,9 +6,10 @@ The starting point for most users should be the basic installation, which requir
 
 Beyond this, modifications are described that:
 * Make the VGA signals available on PL4, for neater cabling.
-** See [[Modifications to output VGA to Connector PL4]].
+* See [[Modifications to output VGA to Connector PL4]].
 * Relocate the GODIL register block to #BDXX, for compatibility with existing Atom SID software.
-** See [[Modifications to map GODIL Registers to #BDxx]].
+* See [[Modifications to map GODIL Registers to #BDxx]].
+
 ## Jumpers and Connections Reference
 
 This diagram shows the jumpers and connections to the GODIL.
