@@ -13,10 +13,10 @@ The AtomGodilVideo project is an FPGA based video adapter for the Acorn Atom. It
 
 For further information, see the following pages:
 - [[Buying a GODIL]].
-- [[GODIL Installation]].
+- [[Basic GODIL Installation]].
 - [[Instructions for programming the GODIL using the Xilinx Tools]].
 - [[GODIL memory map and register description]].
 - [[Modifications to output VGA to Connector PL4]].
-- [[Modifications to map GODIL to #BDxx]].
+- [[Modifications to map GODIL Registers to #BDxx]].
 - [[Useful Links]].
 
