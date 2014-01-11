@@ -1,6 +1,27 @@
-Create a new directory called AtomGodil and copy the Top.bit file to this directory
+##  Overview
+
+This page gives instructions for programming the GODIL.
+
+It assumes that you have the GOPLCP JTAG Adapter, which is a Xilinx JTAG programmer compatible with the Parallel Cable III. It has the correct pitch connector to fit the GODIL, which is non-standard:
+* http://shop.trenz-electronic.de/catalog/product_info.php?cPath=1_48_136&products_id=135
+
+The software to drive this programmer is Xilinx iMPACT. The latest version that officially support the Parallel Cable III is included in the ISE Design Tools 10.1:
+* http://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools/v10_1.html
+
+The GODIL should be fitted to the Atom, and then programmed in-circuit with the Atom powered up.
+
+Once programmed, it seems to be necessary to power cycle the Atom.
+
+As a precaution, do not connect or disconnect the programming cable with the Atom powered up.
+
+##  Download the latest BIT file from GitHub
+
+The latest code with the VGA80x40 mode is in the vga80 branch:
+* https://github.com/hoglet67/AtomGodilVideo/blob/vga80/Top.bit
 
 ##  Create the PROM File
+
+Create a new directory called AtomGodil and copy the Top.bit file to this directory
 
 Start iMPACT 10.0
 
