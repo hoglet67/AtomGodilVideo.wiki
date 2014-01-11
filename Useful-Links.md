@@ -7,6 +7,9 @@ Stardot Threads:
 * [Atom Software Archive](http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=6544) - includes lots of SID software in the latest beta
 * [Atom SID](http://www.stardot.org.uk/forums/viewtopic.php?f=44&t=7256) - Kees's original Atom SID
 
+Atom Links:
+* [Scan of the Circuit Diagram](http://stardot.org.uk/mirrors/www.bbcdocs.com/filebase/hardware/circuit/202_000-3.png)- very good quality
+
 Software Links:
 * [Xilinx ISE 10.1 Software] (http://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools/v10_1.html) - latest version that supports the parallel port programmer
 * [Xilinx ISE 14.7 Software](http://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools/v2012_4---14_7.html) - latest version for synthesis and routing
@@ -23,3 +26,4 @@ VHDL Designs used in the GODIL:
 * [Mirror of Keith Howell's 6847 font page](http://members.casema.nl/hhaydn/howel/logic/font.htm)
 * [Pacedev 6847 Design](https://svn.pacedev.net/repos/pace/sw/src/component/video/mc6847.vhd)
 * [Pacedev 6847 Character ROMs](https://svn.pacedev.net/repos/pace/sw/src/platform/coco1/roms)
+
