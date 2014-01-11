@@ -1,4 +1,4 @@
-In the basic installation the VGA signals are picked up from the GODIL test connector.
+In the [[Basic GODIL installation]] the VGA signals are picked up from the GODIL test connector.
 
 It is possible to route the VGA signals to Connector PL4, which can be easier and neater to cable, but requires some modifications to the Atom and to the GODIL. The only downside is that because of the limited number of signals between the 6847 and PL4, there is only 1 bit of Green, and so orange will appear as yellow.
 
