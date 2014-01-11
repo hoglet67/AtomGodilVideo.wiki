@@ -5,3 +5,4 @@ Here are some useful links:
 * [vga80x40 Design on Opencores](http://opencores.org/project,interface_vga80x40)
 * [NetSID Papilio Design](https://code.google.com/p/netsid-papilio/source/list)
 * [Mirror of Keith Howell's 6847 font page](http://members.casema.nl/hhaydn/howel/logic/font.htm)
+* [Xilinx XISE 10.1 Software](http://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools/v10_1.html)
