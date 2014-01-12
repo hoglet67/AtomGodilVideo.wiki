@@ -42,7 +42,7 @@ Once the GODIL is installed in the Atom, the Atom can be powered up and the GODI
 
 ## Preserving Atom Reset Behaviour
 
-This step is optional. To keep the Atom in Text Mode when Reset held down, connect a second flying lead to from nRESET (e.g. pin 40 of the 6502 - IC22) to pin C1 of the GODIL.
+This step is optional, but recommended. To keep the Atom in Text Mode when Reset held down, connect a second flying lead to from nRESET (e.g. pin 40 of the 6502 - IC22) to pin C1 of the GODIL. This will also reset the video to 32x16 and stop the SID from playing music after <break> is pressed.
 
 ## Making up Video/Audio Cables
 
