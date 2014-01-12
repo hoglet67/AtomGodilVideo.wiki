@@ -50,6 +50,8 @@ Exit iMPACT, and don't bother saving the project
 
 ## Program the PROM File into the GODIL
 
+_Note: reprogramming the GODIL will erase all contents from the video memory. Save any data that you want to preserve to an external storage._
+
 Start iMPACT 10.0
 
 Choose "create a new project" and click OK
