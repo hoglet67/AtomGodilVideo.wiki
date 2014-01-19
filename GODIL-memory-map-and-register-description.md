@@ -156,13 +156,13 @@ The register is read-only - currently the pointer position cannot be set program
 
 Address: #BDEA or #9FCA
 
-Default value: #00
+Default value: #80
 
 Writing to this register allows the pointer to be enabled/disabled, and allows a the pointer image to be selected from 32 available pointer.
 
 | Bit | Description |  0   |  1   |
 |----------|----------------|-----|-----|
-| Bit 7 | Enable Pointer | Disabled | Enabled |
+| Bit 7 | Enable Pointer | Enabled | Disabled |
 | Bits 6-5 | Unused | | |
 | Bits 4-0 | Pointer Image Selection | | |
 
@@ -170,7 +170,7 @@ Reading from this register indicated whether the pointer is enabled, and returns
 
 | Bit | Description |  0   |  1   |
 |----------|----------------|-----|-----|
-| Bit 7 | Enable Pointer | Disabled | Enabled|
+| Bit 7 | Enable Pointer | Enabled | Disabled |
 | Bit 6-3 | Unused | | |
 | Bit 2 | Middle Mouse Button | Pressed | Not Pressed |
 | Bit 1 | Right Mouse Button | Pressed | Not Pressed |
