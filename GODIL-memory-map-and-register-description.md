@@ -162,7 +162,7 @@ Writing to this register allows the pointer to be enabled/disabled, and allows a
 
 | Bit | Description |  0   |  1   |
 |----------|----------------|-----|-----|
-| Bit 7 | Enable Pointer | Enabled | Disabled |
+| Bit 7 | Disable Pointer | Enabled | Disabled |
 | Bits 6-5 | Unused | | |
 | Bits 4-0 | Pointer Image Selection | | |
 
@@ -170,7 +170,7 @@ Reading from this register indicated whether the pointer is enabled, and returns
 
 | Bit | Description |  0   |  1   |
 |----------|----------------|-----|-----|
-| Bit 7 | Enable Pointer | Enabled | Disabled |
+| Bit 7 | Disable Pointer | Enabled | Disabled |
 | Bit 6-3 | Unused | | |
 | Bit 2 | Middle Mouse Button | Pressed | Not Pressed |
 | Bit 1 | Right Mouse Button | Pressed | Not Pressed |
