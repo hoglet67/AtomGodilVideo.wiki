@@ -62,3 +62,8 @@ Cut one connector off the VGA cable, strip back the insulation, and make up a ca
 
 You'll need to use a multimeter to determine which wire connects to which pin on the remaining VGA connector. The Red, Green, Blue and HSync signals are usually individually screen. Carefully strip these back, and connect each of the screens back to pin 1.
 
+## Connecting a PS/2 Mouse
+
+A PS/2 Mouse can be connected to header pins C24 (+5V), A24 (CLK), C25 (DATA) and A25 (0V).
+
+The only thing to be aware of is that there is very little space above the GODIL when the case is closed, so a low profile female pin header should be used, otherwise the Atom case may not close properly.
