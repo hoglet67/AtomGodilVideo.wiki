@@ -13,9 +13,9 @@ Two addresses are given for each register: the first is with the SID Address jum
 | VGA80x40 Control Register 2 | #BDE5 | #9FC5 |
 | unused | #BDE6 | #9FC6 |
 | unused | #BDE7 | #9FC7 |
-| Mouse Pointer X | #BDE8 | #9FC8 |
-| Mouse Pointer Y | #BDE9 | #9FC9 |
-| Mouse Pointer Enable and Pointer Icon Selection | #BDEA | #9FCA |
+| Pointer X Location| #BDE8 | #9FC8 |
+| Pointer Y Location | #BDE9 | #9FC9 |
+| Pointer Control/Status | #BDEA | #9FCA |
 | unused | #BDEB | #9FCB |
 | unused | #BDEC | #9FCC |
 | unused | #BDED | #9FCD |
