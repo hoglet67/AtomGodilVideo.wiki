@@ -25,4 +25,4 @@ A small dongle can be made up from:
 * 15 Pin HD-DSub Socket
 * Three 330R resistors, for R,G,B, which can be fitted inside the HD-DSub Socket
 
-To enable this mode, the jumper between GODIL pins C25 and A25 should be fitted.
+To enable this mode, the jumper between GODIL pins B23 and B24 should be fitted. Note, on earlier implementations, this link was between pins C25 and A25, but this was changes to make space for the PS/2 Mouse Connections.
