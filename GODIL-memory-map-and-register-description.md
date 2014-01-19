@@ -140,7 +140,7 @@ Default value: #7F (centre of the screen)
 
 This register returns the X location of the pointer, from 0 (left) to 255 (right).
 
-The register is read-only - currently the mouse position cannot be set programmatically.
+The register is read-only - currently the pointer position cannot be set programmatically.
 
 ## Pointer Y Location
 
@@ -150,7 +150,7 @@ Default value: #5F (centre of the screen)
 
 This register returns the Y location of the pointer, from 0 (top) to 191 (bottom).
 
-The register is read-only - currently the mouse position cannot be set programmatically.
+The register is read-only - currently the pointer position cannot be set programmatically.
 
 ## Pointer Control/Status
 
