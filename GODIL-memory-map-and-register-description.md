@@ -10,12 +10,24 @@ Two addresses are given for each register: the first is with the SID Address jum
 | VGA80x40 Hardware Cursor Column Register | #BDE2 | #9FC2 | 
 | VGA80x40 Hardware Cursor Row Register | #BDE3 | #9FC3 | 
 | VGA80x40 Control Register 1 | #BDE4 | #9FC4 | 
-| VGA80x40 Control Register 2 | #BDE5 | #9FC5 | 
+| VGA80x40 Control Register 2 | #BDE5 | #9FC5 |
+| unused | #BDE6 | #9FC6 |
+| unused | #BDE7 | #9FC7 |
+| Mouse Pointer X | #BDE8 | #9FC8 |
+| Mouse Pointer Y | #BDE9 | #9FC9 |
+| Mouse Pointer Enable and Pointer Icon Selection | #BDEA | #9FCA |
+| unused | #BDEB | #9FCB |
+| unused | #BDEC | #9FCC |
+| unused | #BDED | #9FCD |
+| unused | #BDEE | #9FCE |
+| unused | #BDEF | #9FCF |
 | Character Data Registers  | #BDF0-#BDFB | #9FD0-#9FDB | 
 | VGA80x40 Character Values | #8000-#8C7F | #8000-#8C7F | 
 | VGA80x40 Character Attributes | #8C80-#98FF | #8C80-#98FF |
 
-All of the registers are write-only, unless otherwise stated.
+All of the registers are read/write, unless otherwise stated.
+
+Unused registers currently read back as #AA.
 
 ## SID Registers
 
@@ -119,6 +131,50 @@ This register controls the operation of the VGA80x40 mode.
 | Bit 2 | Default Background Colour | No Red | Red |
 | Bit 1 | Default Background Colour | No Green | Green | 
 | Bit 0 | Default Background Colour  | No Blue | Blue |
+
+## Pointer X Location
+
+Address: #BDE8 or #9FC8
+
+Default value: #7F (centre of the screen)
+
+This register returns the X location of the pointer, from 0 (left) to 255 (right).
+
+The register is read-only - currently the mouse position cannot be set programmatically.
+
+## Pointer Y Location
+
+Address: #BDE9 or #9FC9
+
+Default value: #5F (centre of the screen)
+
+This register returns the Y location of the pointer, from 0 (top) to 191 (bottom).
+
+The register is read-only - currently the mouse position cannot be set programmatically.
+
+## Pointer Control/Status
+
+Address: #BDEA or #9FCA
+
+Default value: #00
+
+Writing to this register allows the pointer to be enabled/disabled, and allows a the pointer image to be selected from 32 available pointer.
+
+| Bit | Description |  0   |  1   |
+|----------|----------------|-----|-----|
+| Bit 7 | Enable Pointer | Disabled | Enabled |
+| Bits 6-5 | Unused | | |
+| Bits 4-0 | Pointer Image Selection | | |
+
+Reading from this register indicated whether the pointer is enabled, and returns the current status of the left, middle and right mouse buttons.
+
+| Bit | Description |  0   |  1   |
+|----------|----------------|-----|-----|
+| Bit 7 | Enable Pointer | Disabled | Enabled|
+| Bit 6-3 | Unused | | |
+| Bit 2 | Middle Mouse Button | Pressed | Not Pressed |
+| Bit 1 | Right Mouse Button | Pressed | Not Pressed |
+| Bit 0 | Left Mouse Button  | Pressed | Not Pressed |
 
 ## Character Data Registers
 
