@@ -10,6 +10,8 @@ The AtomGodilVideo project is an FPGA based video adapter for the Acorn Atom. It
 - extended 32x16 text mode allowing access to the Semigraphics 4 characters in 8 colours.
 - new 80x40 text mode with per-character attributes controlling foreground and background characters, semigraphics and underline.
 - a full implementation of a SID sound chip, including filters.
+- a PS/2 Mouse Interface (256x192 resolution, 3 buttons)
+- 32 Hardware mouse pointer icons (CLEAR 4 only) compatible with Atomic Windows.
 
 For further information, see the following pages:
 - [[Buying a GODIL]].
