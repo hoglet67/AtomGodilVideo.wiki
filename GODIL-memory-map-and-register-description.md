@@ -11,8 +11,8 @@ Two addresses are given for each register: the first is with the SID Address jum
 | VGA80x40 Hardware Cursor Row Register | #BDE3 | #9FC3 | 
 | VGA80x40 Control Register 1 | #BDE4 | #9FC4 | 
 | VGA80x40 Control Register 2 | #BDE5 | #9FC5 |
-| unused | #BDE6 | #9FC6 |
-| unused | #BDE7 | #9FC7 |
+| Horizontal Scroll Offset | #BDE6 | #9FC6 |
+| Vertical Scroll Offset | #BDE7 | #9FC7 |
 | Pointer X Location| #BDE8 | #9FC8 |
 | Pointer Y Location | #BDE9 | #9FC9 |
 | Pointer Control/Status | #BDEA | #9FCA |
@@ -44,7 +44,7 @@ Default value: #00
 | Bit | Description |  0   |  1   |
 |----------|----------------|-----|-----|
 | Bit 7 | VGA80x40 Mode  | Disabled | Enabled |
-| Bit 6 | Unused | | |
+| Bit 6 | Hardware Scroll Mode | Disabled | Enabled |
 | Bit 5 | Unused | | |
 | Bit 4 | Unused | | |
 | Bit 3 | Unused | | |
@@ -131,6 +131,32 @@ This register controls the operation of the VGA80x40 mode.
 | Bit 2 | Default Background Colour | No Red | Red |
 | Bit 1 | Default Background Colour | No Green | Green | 
 | Bit 0 | Default Background Colour  | No Blue | Blue |
+
+## Horizontal Scroll Offset
+
+Address: #BDE6 or #9FC6
+
+Default value: #00
+
+This register controls the horizontal scroll offset, if hardware scrolling is enabled.
+
+Legal values are:
+* 0 to 15 in modes 1a, 1, 2 and 3.
+* 0 to 31 in modes 0, 2a, 3a, 4a, and 4.
+
+## Horizontal Scroll Offset
+
+Address: #BDE7 or #9FC7
+
+Default value: #00
+
+This register controls the vertical scroll offset, if hardware scrolling is enabled.
+
+Legal values are:
+* 0 to 15 in mode 0.
+* 0 to 63 in modes 1a, 1 and 2a.
+* 0 to 95 in modes 2 and 3a.
+* 0 to 191 in modes 41 and 4.
 
 ## Pointer X Location
 
