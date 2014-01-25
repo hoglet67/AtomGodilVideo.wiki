@@ -144,7 +144,13 @@ Legal values are:
 * 0 to 15 in modes 1a, 1, 2 and 3.
 * 0 to 31 in modes 0, 2a, 3a, 4a, and 4.
 
-## Horizontal Scroll Offset
+In mode 0, horizontal scrolling is in units of 1 character.
+
+In modes 1, 2, 3 and 4, horizontal scrolling is in units of 8 pixels.
+
+In modes 1a, 2a, 3a and 4, horizontal scrolling is in units of 4 pixels.
+
+## Vertical Scroll Offset
 
 Address: #BDE7 or #9FC7
 
@@ -157,6 +163,10 @@ Legal values are:
 * 0 to 63 in modes 1a, 1 and 2a.
 * 0 to 95 in modes 2 and 3a.
 * 0 to 191 in modes 41 and 4.
+
+In mode 0, vertical scrolling is in units of 1 character.
+
+In modes 1a, 1, 2a, 2, 3a, 3, 4a and 4, vertical scrolling is in units of 1 pixels.
 
 ## Pointer X Location
 
