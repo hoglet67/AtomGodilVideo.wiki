@@ -13,6 +13,7 @@ Atom Links:
 Software Links:
 * [Xilinx ISE 10.1 Software] (http://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools/v10_1.html) - latest version that supports the parallel port programmer
 * [Xilinx ISE 14.7 Software](http://www.xilinx.com/support/download/index.html/content/xilinx/en/downloadNav/design-tools/v2012_4---14_7.html) - latest version for synthesis and routing
+* [usb-driver-HEAD-2d19c7c.tar.gz](http://www.acornatom.nl/download/usb-driver-HEAD-2d19c7c.tar.gz) - Libusb driver for Linux when windrv6 cannot be loaded
 
 Hardware Data Sheets:
 * [GODIL User Manual](http://www.oho-elektronik.de/pics/UM_GODIL.pdf)
