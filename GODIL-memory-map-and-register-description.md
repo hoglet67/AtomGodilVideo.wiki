@@ -141,10 +141,11 @@ Default value: #00
 This register controls the horizontal scroll offset, if hardware scrolling is enabled.
 
 Legal values are:
+* 0 to 79 in mode VGA80x40.
 * 0 to 15 in modes 1a, 1, 2 and 3.
 * 0 to 31 in modes 0, 2a, 3a, 4a, and 4.
 
-In mode 0, horizontal scrolling is in units of 1 character.
+In modes 0 and VGA80x40, horizontal scrolling is in units of 1 character.
 
 In modes 1, 2, 3 and 4, horizontal scrolling is in units of 8 pixels.
 
@@ -159,12 +160,13 @@ Default value: #00
 This register controls the vertical scroll offset, if hardware scrolling is enabled.
 
 Legal values are:
+* 0 to 39 in mode VGA80x40.
 * 0 to 15 in mode 0.
 * 0 to 63 in modes 1a, 1 and 2a.
 * 0 to 95 in modes 2 and 3a.
 * 0 to 191 in modes 41 and 4.
 
-In mode 0, vertical scrolling is in units of 1 character.
+In modes 0 and VGA80x40, vertical scrolling is in units of 1 character.
 
 In modes 1a, 1, 2a, 2, 3a, 3, 4a and 4, vertical scrolling is in units of 1 pixels.
 
