@@ -75,3 +75,8 @@ From the top menu, select Operations/Program...
 Programming should take about 40 seconds. Look carefully for any errors.
 
 Exit iMPACT, and don't bother saving the project
+
+
+***
+Note for Linux users:
+If Impact keeps complaining about windrv6 not being loaded, take a look at this page: [http://rmdir.de/~michael/xilinx/](http://rmdir.de/~michael/xilinx/) It provides the necessary drivers to recognize the parallel adapter. After you compiled the driver don't forget to execute this: export LD_PRELOAD=/path/to/libusb-driver.so or include this in your profile.
