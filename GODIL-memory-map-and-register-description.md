@@ -184,9 +184,9 @@ The register is read-only - currently the pointer position cannot be set program
 
 Address: #BDE9 or #9FC9
 
-Default value: #5F (centre of the screen)
+Default value: #A0 (centre of the screen)
 
-This register returns the Y location of the pointer, from 0 (top) to 191 (bottom).
+This register returns the Y location of the pointer, from 255 (top) to 64 (bottom).
 
 The register is read-only - currently the pointer position cannot be set programmatically.
 
