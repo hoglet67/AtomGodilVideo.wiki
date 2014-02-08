@@ -4,40 +4,38 @@ Two addresses are given for each register: the first is with the SID Address jum
 
 | Description | SID Address Jumper On | SID Address Jumper Off |
 |-------------|-----------------------|------------------------|
-| SID Registers | #BDC0-#BDDC | #9FE0-#9FFC |
-| Mode Extension Register | #BDE0 | #9FC0 | 
-| Character Address Register | #BDE1 | #9FC1 | 
-| VGA80x40 Hardware Cursor Column Register | #BDE2 | #9FC2 | 
-| VGA80x40 Hardware Cursor Row Register | #BDE3 | #9FC3 | 
-| VGA80x40 Control Register 1 | #BDE4 | #9FC4 | 
-| VGA80x40 Control Register 2 | #BDE5 | #9FC5 |
-| Horizontal Scroll Offset | #BDE6 | #9FC6 |
-| Vertical Scroll Offset | #BDE7 | #9FC7 |
-| Pointer X Location| #BDE8 | #9FC8 |
-| Pointer Y Location | #BDE9 | #9FC9 |
-| Pointer Control/Status | #BDEA | #9FCA |
-| unused | #BDEB | #9FCB |
-| unused | #BDEC | #9FCC |
-| unused | #BDED | #9FCD |
-| unused | #BDEE | #9FCE |
-| unused | #BDEF | #9FCF |
-| Character Data Registers  | #BDF0-#BDFB | #9FD0-#9FDB | 
+| SID Registers | #BDC0-#BDDC | #9FC0-#9FDC |
+| Mode Extension Register | #BDE0 | #9FE0 | 
+| Character Address Register | #BDE1 | #9FE1 | 
+| VGA80x40 Hardware Cursor Column Register | #BDE2 | #9FE2 | 
+| VGA80x40 Hardware Cursor Row Register | #BDE3 | #9FE3 | 
+| VGA80x40 Control Register 1 | #BDE4 | #9FE4 | 
+| VGA80x40 Control Register 2 | #BDE5 | #9FE5 |
+| Horizontal Scroll Offset | #BDE6 | #9FE6 |
+| Vertical Scroll Offset | #BDE7 | #9FE7 |
+| Pointer X Location| #BDE8 | #9FE8 |
+| Pointer Y Location | #BDE9 | #9FE9 |
+| Pointer Control/Status | #BDEA | #9FEA |
+| Scroll Left Margin | #BDEB | #9FEB |
+| Scroll Right Margin | #BDEC | #9FEC |
+| Scroll Top Margin | #BDED | #9FED |
+| Scroll Bottom Margin | #BDEE | #9FEE |
+| Version | #BDEF | #9FEF |
+| Character Data Registers  | #BDF0-#BDFB | #9FF0-#9FFB | 
 | VGA80x40 Character Values | #8000-#8C7F | #8000-#8C7F | 
 | VGA80x40 Character Attributes | #8C80-#98FF | #8C80-#98FF |
 
 All of the registers are read/write, unless otherwise stated.
 
-Unused registers currently read back as #AA.
-
 ## SID Registers
 
-Address: #BDC0-#BDDC or #9FE0-#9FFC
+Address: #BDC0-#BDDC or #9FC0-#9FDC
 
 See the SID Datasheet for the function of these registers.
 
 ## Mode Extension Register
 
-Address: #BDE0 or #9FC0
+Address: #BDE0 or #9FE0
 
 Default value: #00
 
@@ -63,7 +61,7 @@ Default value: #00
 
 ## Character Address Register
 
-Address: #BDE1 or #9FC1
+Address: #BDE1 or #9FE1
 
 Default value: #00
 
@@ -78,7 +76,7 @@ This register is used to map a specific character of the character generator int
 
 ## VGA80x40 Hardware Cursor Column Register
 
-Address: #BDE2 or #9FC2
+Address: #BDE2 or #9FE2
 
 Default value: #00
 
@@ -88,7 +86,7 @@ This register controls the horizontal character position of the cursor in the VG
 
 ## VGA80x40 Hardware Cursor Row Register
 
-Address: #BDE3 or #9FC3
+Address: #BDE3 or #9FE3
 
 Default value: #00
 
@@ -96,7 +94,7 @@ This register controls the vertical character position of the cursor in the VGA8
 
 ## VGA80x40 Control Register 1
 
-Address: #BDE4 or #9FC4
+Address: #BDE4 or #9FE4
 
 Default value: #82
 
@@ -115,7 +113,7 @@ This register controls the operation of the VGA80x40 mode.
 
 ## VGA80x40 Control Register 2
 
-Address: #BDE5 or #9FC5
+Address: #BDE5 or #9FE5
 
 Default value: #00
 
@@ -134,7 +132,7 @@ This register controls the operation of the VGA80x40 mode.
 
 ## Horizontal Scroll Offset
 
-Address: #BDE6 or #9FC6
+Address: #BDE6 or #9FE6
 
 Default value: #00
 
@@ -153,7 +151,7 @@ In modes 1a, 2a, 3a and 4, horizontal scrolling is in units of 4 pixels.
 
 ## Vertical Scroll Offset
 
-Address: #BDE7 or #9FC7
+Address: #BDE7 or #9FE7
 
 Default value: #00
 
@@ -172,7 +170,7 @@ In modes 1a, 1, 2a, 2, 3a, 3, 4a and 4, vertical scrolling is in units of 1 pixe
 
 ## Pointer X Location
 
-Address: #BDE8 or #9FC8
+Address: #BDE8 or #9FE8
 
 Default value: #7F (centre of the screen)
 
@@ -182,7 +180,7 @@ The register is read-only - currently the pointer position cannot be set program
 
 ## Pointer Y Location
 
-Address: #BDE9 or #9FC9
+Address: #BDE9 or #9FE9
 
 Default value: #A0 (centre of the screen)
 
@@ -192,7 +190,7 @@ The register is read-only - currently the pointer position cannot be set program
 
 ## Pointer Control/Status
 
-Address: #BDEA or #9FCA
+Address: #BDEA or #9FEA
 
 Default value: #80
 
@@ -221,6 +219,56 @@ Address: #BDF0-#BDFB or #9FD0-#9FDB
 These 12 registers allow the character selected by the Character Address register to be re-programmed.
 
 Each character is 8 horizontal pixels by 12 vertical pixels. There is one register for each row of the character. Bit 7 corresponds to the left most pixel, and Bit 0 the right most pixel.
+
+## Scroll Left Margin
+
+Address: #BDEB or #9FEB
+
+Default value: #00
+
+This register the controls the left margin of the hardware scroll window. Units are the same as the horizontal scroll offset. A value of zero will eliminate the margin.
+
+This is not used in the VGA80x40 mode.
+
+## Scroll Right Margin
+
+Address: #BDEC or #9FEC
+
+Default value: #00
+
+This register the controls the right margin of the hardware scroll window. Units are the same as the horizontal scroll offset. A value of zero will eliminate the margin.
+
+This is not used in the VGA80x40 mode.
+
+## Scroll Top Margin
+
+Address: #BDED or #9FED
+
+Default value: #00
+
+This register the controls the top margin of the hardware scroll window. Units are the same as the vertical scroll offset. A value of zero will eliminate the margin.
+
+This is not used in the VGA80x40 mode.
+
+## Scroll Bottom Margin
+
+Address: #BDEE or #9FEE
+
+Default value: #00
+
+This register the controls the bottom margin of the hardware scroll window. Units are the same as the vertical scroll offset. A value of zero will eliminate the margin.
+
+This is not used in the VGA80x40 mode.
+
+## Version
+
+Address: #BDEF or #9FEF
+
+Default value: #10
+
+The lower nibble is the minor version number. This will be incremented for bug fixes and backwards compatible changes.
+
+The upper nibble is the major version number. The will be incremented for non-backwards compatible changes.
 
 ## VGA80x40 Character Values
 
