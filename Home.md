@@ -13,6 +13,8 @@ The AtomGodilVideo project is an FPGA based video adapter for the Acorn Atom. It
 - a PS/2 Mouse Interface (256x192 resolution, 3 buttons)
 - 32 Hardware mouse pointer icons (CLEAR 4 only) compatible with Atomic Windows.
 - horizontal and vertical hardware scrolling in all Atom modes, and in 80x40 text mode.
+- left, right, top, bottom margins for hardware scrolling in all Atom modes.
+- major.minor version register for software compatibility checking.
 
 For further information, see the following pages:
 - [[Buying a GODIL]].
