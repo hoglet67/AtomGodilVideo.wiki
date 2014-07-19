@@ -4,6 +4,9 @@ Two addresses are given for each register: the first is with the SID Address jum
 
 | Description | SID Address Jumper On | SID Address Jumper Off |
 |-------------|-----------------------|------------------------|
+| UART Data Register | #BDB0 | #9DB0 |
+| UART Status Register | #BDB1 | #9DB1 |
+| UART Baud Rate Register | #BDB2-#BDB3 | #9DB2-#9DB3 |
 | SID Registers | #BDC0-#BDDC | #9FC0-#9FDC |
 | Mode Extension Register | #BDE0 | #9FE0 | 
 | Character Address Register | #BDE1 | #9FE1 | 
@@ -26,6 +29,59 @@ Two addresses are given for each register: the first is with the SID Address jum
 | VGA80x40 Character Attributes | #8C80-#98FF | #8C80-#98FF |
 
 All of the registers are read/write, unless otherwise stated.
+
+## UART Data Register
+
+Address: #BDB0 or #9DB0
+
+Default value: #00
+
+Writing to this register causes a character to be transmitted, and sets Tx Ready bit to 0.
+
+Reading from this register returns the last received, and sets the Rx Available bit to 0.
+
+The character format is fixed at 1 Start bit, 8 Data bits, 1 Stop bits, No Parity.
+
+## UART Status Register
+
+Address: #BDB0 or #9DB0
+
+Default value: #01
+
+This register is read only, and indicates the transmit and receive status.
+
+| Bit | Description |  0   |  1   |
+|----------|----------------|-----|-----|
+| Bit 7-2 | Unused | | |
+| Bit 1 | Rx Available | Not Available |  Available |
+| Bit 0 | Tx Ready | Not Ready |  Ready |
+
+Tx Ready is set to 0 when a character is written to the data register, and is set to 1 when the character has been transmitted.
+
+Rx Available is set to 1 when a character is received, and is set to 0 when the data register is read.
+
+## UART Baud Rate Register
+
+Address: #BDB2 or #9DB2 (Lo Byte) 
+Address: #BDB3 or #9DB3 (Hi Byte) 
+
+Default value: #0045 (115,200 baud)
+
+This value should be set to 8,000,000 / baudrate.
+
+Examples:
+
+| Baud Rate | Value |
+| 300 | #682A |
+| 600 | #3415 |
+| 1200 | #1A0A |
+| 2400 | #0D05 |
+| 4800 | #0682 |
+| 9600 | #0341 |
+| 19200 | #01A0 |
+| 38400 | #00D0 |
+| 57600 | #008A |
+| 115200 | #0045 |
 
 ## SID Registers
 
@@ -264,7 +320,7 @@ This is not used in the VGA80x40 mode.
 
 Address: #BDEF or #9FEF
 
-Default value: #10
+Default value: #11
 
 The lower nibble is the minor version number. This will be incremented for backwards compatible changes, such as the addition of new features that leave existing feature unchanged.
 
