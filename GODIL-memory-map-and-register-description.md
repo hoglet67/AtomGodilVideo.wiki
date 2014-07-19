@@ -72,6 +72,7 @@ This value should be set to 8,000,000 / baudrate.
 Examples:
 
 | Baud Rate | Value |
+|-----------|--------|
 | 300 | #682A |
 | 600 | #3415 |
 | 1200 | #1A0A |
