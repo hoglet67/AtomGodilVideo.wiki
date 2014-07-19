@@ -5,7 +5,7 @@ Two addresses are given for each register: the first is with the SID Address jum
 | Description | SID Address Jumper On | SID Address Jumper Off |
 |-------------|-----------------------|------------------------|
 | UART Data Register | #BDB0 | #9DB0 |
-| UART Status Register | #BDB1 | #9DB1 |
+| UART Control/Status Register | #BDB1 | #9DB1 |
 | UART Baud Rate Register | #BDB2-#BDB3 | #9DB2-#9DB3 |
 | SID Registers | #BDC0-#BDDC | #9FC0-#9FDC |
 | Mode Extension Register | #BDE0 | #9FE0 | 
@@ -42,7 +42,7 @@ Reading from this register returns the last received, and sets the Rx Available 
 
 The character format is fixed at 1 Start bit, 8 Data bits, 1 Stop bits, No Parity.
 
-## UART Status Register
+## UART Control/Status Register
 
 Address: #BDB0 or #9DB0
 
@@ -52,9 +52,15 @@ This register is read only, and indicates the transmit and receive status.
 
 | Bit | Description |  0   |  1   |
 |----------|----------------|-----|-----|
-| Bit 7-2 | Unused | | |
+| Bit 7 | Emulate Break |  Disabled | Enabled |
+| Bit 6 | Emulate Escape | Disabled | Enabled |
+| Bit 5-2 | Unused | | |
 | Bit 1 | Rx Available | Not Available |  Available |
 | Bit 0 | Tx Ready | Not Ready |  Ready |
+
+Emulate Break emulates the BREAK key being pressed when character #19 (Ctrl^Z) is received (AtomFPGA only).
+
+Emulate Escape emulates the ESCAPE key being pressed when character #1B (Ctrl^]) is received (AtomFPGA only).
 
 Tx Ready is set to 0 when a character is written to the data register, and is set to 1 when the character has been transmitted.
 
