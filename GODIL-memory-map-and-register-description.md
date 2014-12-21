@@ -44,7 +44,7 @@ The character format is fixed at 1 Start bit, 8 Data bits, 1 Stop bits, No Parit
 
 ## UART Control/Status Register
 
-Address: #BDB0 or #9DB0
+Address: #BDB1 or #9DB1
 
 Default value: #01
 
