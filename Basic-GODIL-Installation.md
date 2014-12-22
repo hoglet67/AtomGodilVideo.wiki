@@ -59,7 +59,7 @@ You'll need:
 
 Cut one connector off the VGA cable, strip back the insulation, and make up a cable according to the following diagram:
 
-![godil_test_connector.png](https://raw2.github.com/hoglet67/AtomGodilVideo/master/docs/godil_test_connector.png)
+![godil_test_connector.png](https://raw.githubusercontent.com/hoglet67/AtomGodilVideo/master/docs/godil_test_connector.png)
 
 You'll need to use a multimeter to determine which wire connects to which pin on the remaining VGA connector. The Red, Green, Blue and HSync signals are usually individually screen. Carefully strip these back, and connect each of the screens back to pin 1.
 
