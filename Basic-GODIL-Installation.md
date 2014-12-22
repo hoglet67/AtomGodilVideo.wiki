@@ -14,8 +14,9 @@ Relocate the GODIL register block to #BDXX, for compatibility with existing Atom
 
 ## Jumpers and Connections Reference
 
-eoisThis diagram shows the jumpers and connections to the GODIL.
-![godil_jumper_and_connections.png](https://raw2.github.com/hoglet67/AtomGodilVideo/master/docs/godil_jumper_and_connections.png)
+This diagram shows the jumpers and connections to the GODIL.
+![godil_jumper_and_connections.png](https://raw.githubusercontent.com/hoglet67/AtomGodilVideo/master/docs/godil_jumper_and_connections.png)
+
 
 The two power supply jumpers must always be fitted as shown.
 
