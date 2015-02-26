@@ -106,8 +106,8 @@ Default value: #00
 |----------|----------------|-----|-----|
 | Bit 7 | VGA80x40 Mode  | Disabled | Enabled |
 | Bit 6 | Hardware Scroll Mode | Disabled | Enabled |
-| Bit 5 | Unused | | |
-| Bit 4 | Unused | | |
+| Bit 5 | Bank Select for video side of Video Ram | Bank 0 | Bank 1 |
+| Bit 4 | Bank Select for 6502 side of Video Ram | Bank 0 | Bank 1 |
 | Bit 3 | Unused | | |
 | Bit 2-0 | Extension Mode | See below | See below |
 
