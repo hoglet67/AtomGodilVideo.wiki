@@ -327,7 +327,7 @@ This is not used in the VGA80x40 mode.
 
 Address: #BDEF or #9FEF
 
-Default value: #11
+Default value: #12
 
 The lower nibble is the minor version number. This will be incremented for backwards compatible changes, such as the addition of new features that leave existing feature unchanged.
 
