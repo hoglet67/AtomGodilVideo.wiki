@@ -37,7 +37,7 @@ The GODIL then replaces IC31 (the 6847).
 
 **Important: Orient the GODIL so the 2x7 pin programming connector is towards the rear of the Atom.**
 
-Connect a flying lead from nWRS (e.g. pin 10 of one of the empty Video RAM sockets - IC32-IC43) to pin D1 on the GODIL.
+Connect a flying lead from nWRS (e.g. pin 10 of one of the empty Video RAM sockets - IC32-IC43) to pin D7 on the GODIL.
 
 Once the GODIL is installed in the Atom, the Atom can be powered up and the GODIL programmed in-circuit. Until the GODIL is programmed, it will not be possible to use the Atom.
 
