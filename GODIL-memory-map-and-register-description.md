@@ -362,10 +362,10 @@ These memory locations are read/write.
 | Bit | Description |  0   |  1   |
 |----------|----------------|-----|-----|
 | Bit 7 | Semigraphics | Disabled |  Enabled |
-| Bit 6 | Foreground Colour | No Red | Red |
-| Bit 5 | Foreground Colour | No Green | Green | 
-| Bit 4 | Foreground Colour  | No Blue | Blue |
+| Bit 6 | Background Colour | No Red | Red |
+| Bit 5 | Background Colour | No Green | Green | 
+| Bit 4 | Background Colour  | No Blue | Blue |
 | Bit 3 | Underline | Disabled | Enabled |
-| Bit 2 | Background Colour | No Red | Red |
-| Bit 1 | Background Colour | No Green | Green | 
-| Bit 0 | Background Colour  | No Blue | Blue |
+| Bit 2 | Foreground Colour | No Red | Red |
+| Bit 1 | Foreground Colour | No Green | Green | 
+| Bit 0 | Foreground Colour  | No Blue | Blue |
